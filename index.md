@@ -9,7 +9,7 @@ permalink: /
 
 ## News
 
-### Website is finally finished and ideas for a game soon
+### No active news
 
 ## 🔥 Trending Games
 
@@ -21,12 +21,8 @@ permalink: /
 ### NO MEMBER OF THE WEEK
 ---
 
-## 💰 Donater of the Week
-
-### NO DONATOR OF THE WEEK
----
-
 ## 💾 Most Popular Updates This Month
 
 ### NO POPULAR UPDATES THIS MONTH
 ---
+
