@@ -9,7 +9,8 @@ permalink: /
 
 ## News
 
-### No active news
+### New game in active development started on october 23rd 2026
+### No active release date
 
 ## 🔥 Trending Games
 
